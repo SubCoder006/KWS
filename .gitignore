@@ -1,0 +1,8 @@
+venv/
+.venv/
+__pycache__/
+node_modules/
+.next/
+data/
+*.tar.gz
+.env.local
