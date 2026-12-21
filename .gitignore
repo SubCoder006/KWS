@@ -1,9 +1,29 @@
+# Python
 venv/
 .venv/
 __pycache__/
+*.pyc
+
+# Node / Next.js
 node_modules/
 .next/
+*.tsbuildinfo
+next-env.d.ts
+
+# Dataset and training outputs
 data/
 *.tar.gz
+out/
+
+# Your recorded voice clips
+backend/my_voice/
+
+# Secrets and local settings
+.env
 .env.local
-my_voice/
+.env.*.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
