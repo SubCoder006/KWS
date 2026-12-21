@@ -6,3 +6,4 @@ node_modules/
 data/
 *.tar.gz
 .env.local
+my_voice/
